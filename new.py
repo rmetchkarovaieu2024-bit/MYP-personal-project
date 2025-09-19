@@ -16,10 +16,8 @@ Window.size = (540, 1000)
 class MenuScreen(Screen):
     pass
 
-
 class IncomeAndExpenseScreen(Screen):
     pass
-
 
 class ViewScreen(Screen):
     def load_table(self):
